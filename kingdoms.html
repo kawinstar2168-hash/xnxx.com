@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-amber-50 text-gray-900 font-sans">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-red-900 text-white px-8 py-4 flex justify-between items-center shadow-md">
+      <h1 class="text-lg md:text-2xl font-bold">
+        ผลกระทบของโซเชียลมีเดียต่อวัยรุ่นไทยในปัจจุบัน
+      </h1>
+
+      <ul class="flex gap-6 items-center">
+        <li><a href="index.html" class="hover:text-yellow-300">หน้าแรก</a></li>
+        <li><a href="timeline.html" class="hover:text-yellow-300">บทนำ</a></li>
+        <li><a href="kingdoms.html" class="hover:text-yellow-300">เนื้อหา</a></li>
+        <li><a href="quiz.html" class="hover:text-yellow-300">การวิเคราะห์</a></li>
+      
+
+        <!-- Dropdown Menu -->
+        <li class="relative">
+          <button id="menu-btn" 
+                  class="bg-yellow-500 text-black px-4 py-2 rounded-lg hover:bg-yellow-400">
+            เลือกหัวข้อ
+          </button>
+          <div id="menu-list" 
+               class="hidden absolute right-0 mt-2 w-48 bg-white text-black rounded-lg shadow-lg">
+            <a href="1.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่1</a>
+            <a href="2.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่2</a>
+            <a href="3.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่3</a>
+            <a href="4.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่4</a>
+            <a href="5.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่5</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+<style>
+      body {
+        background-image: url(img/1708619154535-554311478-work.webp) ;
+        background-size: cover;
+        background-repeat:no-repeat;
+        background-attachment: fixed;
+      }
+    </style>
+    <!-- เนื้อหาข้างล่าง -->
+    <div class="p-6">
+      <p class="text-lg">ลองกดที่ปุ่ม "เลือกหัวข้อ" บนแถบเมนูด้านบน 👆</p>
+    </div>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu-list");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+
+      // คลิกข้างนอกเพื่อปิดเมนู
+      window.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+    </script>
+
+  </body>
+</html>
+

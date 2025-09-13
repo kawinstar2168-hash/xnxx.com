@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-amber-50 text-gray-900 font-sans">
+  <nav class="bg-red-900 text-white px-8 py-4 flex justify-between items-center shadow-md">
+    <h1 class="text-2xl font-bold">ผลกระทบของโซเชียลมีเดียต่อวัยรุ่นไทยในปัจจุบัน</h1>
+    <ul class="flex gap-6">
+      <li><a href="index.html">หน้าแรก</a></li>
+      <li><a href="timeline.html">บทนำ</a></li>
+      <li><a href="kingdoms.html">เนื้อหา</a></li>
+      <li><a href="quiz.html">การวิเคราะห์</a></li>
+      
+    </ul>
+  </nav>
+  <section class="p-8 max-w-3xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6 text-center">การดูแลสุขภาพจิตในยุคดิจิทัล</h2>
+  <form id="mentalHealthQuiz" class="space-y-6">
+
+    <div>
+      <p class="font-semibold">1. วิธีใดช่วยลดความเครียดจากการใช้สื่อดิจิทัล?</p>
+      <label><input type="radio" name="q1" value="a"> a. ใช้โซเชียลมีเดียทุกชั่วโมง </label><br>
+      <label><input type="radio" name="q1" value="b"> b. ตั้งเวลาใช้งานและพักหน้าจอเป็นระยะ </label><br>
+      <label><input type="radio" name="q1" value="c"> c. ไม่นอนเพื่อเล่นโซเชียลต่อ </label><br>
+      <label><input type="radio" name="q1" value="d"> d. เลือกเสพเฉพาะข่าวลือ </label>
+    </div>
+
+    <div>
+      <p class="font-semibold">2. การตั้งสติก่อนใช้อุปกรณ์ดิจิทัลช่วยอย่างไร?</p>
+      <label><input type="radio" name="q2" value="a"> a. ลดความวิตกกังวลและเสพสื่ออย่างมีประโยชน์ </label><br>
+      <label><input type="radio" name="q2" value="b"> b. ทำให้ใช้เวลาโซเชียลมากขึ้น </label><br>
+      <label><input type="radio" name="q2" value="c"> c. ทำให้เสียสุขภาพร่างกาย </label><br>
+      <label><input type="radio" name="q2" value="d"> d. ไม่มีผลใด ๆ </label>
+    </div>
+
+    <div>
+      <p class="font-semibold">3. การฝึกผ่อนคลายจิตใจ เช่น การทำสมาธิหรือโยคะ มีประโยชน์อย่างไร?</p>
+      <label><input type="radio" name="q3" value="a"> a. ช่วยเพิ่มความเครียด </label><br>
+      <label><input type="radio" name="q3" value="b"> b. ช่วยปรับอารมณ์ ลดความวิตกกังวล </label><br>
+      <label><input type="radio" name="q3" value="c"> c. ทำให้ใช้เวลาโซเชียลมากขึ้น </label><br>
+      <label><input type="radio" name="q3" value="d"> d. ไม่มีประโยชน์ </label>
+    </div>
+
+    <div>
+      <p class="font-semibold">4. การสร้างสมดุลระหว่างโลกออนไลน์และชีวิตจริงทำได้โดยวิธีใด?</p>
+      <label><input type="radio" name="q4" value="a"> a. ให้เวลากับกิจกรรมออฟไลน์และคนใกล้ชิด </label><br>
+      <label><input type="radio" name="q4" value="b"> b. เล่นโซเชียลอย่างต่อเนื่อง </label><br>
+      <label><input type="radio" name="q4" value="c"> c. เลิกใช้อุปกรณ์ทั้งหมดทันที </label><br>
+      <label><input type="radio" name="q4" value="d"> d. ติดตามทุกข่าวสารทันที </label>
+    </div>
+
+    <div>
+      <p class="font-semibold">5. ข้อใดเป็นวิธีป้องกันผลกระทบด้านลบของโซเชียลมีเดียต่อสุขภาพจิต?</p>
+      <label><input type="radio" name="q5" value="a"> a. ใช้เวลาในการใช้งานอย่างจำกัดและติดตามเนื้อหาที่เป็นประโยชน์ </label><br>
+      <label><input type="radio" name="q5" value="b"> b. ใช้โซเชียลเพื่อแข่งขันกับเพื่อน </label><br>
+      <label><input type="radio" name="q5" value="c"> c. เสพข่าวสารทุกอย่างโดยไม่เลือก </label><br>
+      <label><input type="radio" name="q5" value="d"> d. เล่นโซเชียลจนดึกทุกวัน </label>
+    </div>
+        <button type="button" onclick="checkAnswers()" class="bg-red-900 text-white px-6 py-2 rounded-lg shadow hover:bg-red-700">ตรวจคำตอบ</button>
+    </form>
+    <div id="result" class="mt-6 text-x1 font-bold text-center"></div>
+    </section>
+  <script>
+  function checkAnswers() {
+    const answers = {
+      q1: "b", q2: "a", q3: "b", q4: "a", q5: "a",
+  
+    };
+
+    let score = 0; // ประกาศตัวแปรเก็บคะแนน
+
+    for (let q in answers) {
+      const selected = document.querySelector(`input[name="${q}"]:checked`);
+      if (selected && selected.value === answers[q]) {
+        score++;
+      }
+    }
+
+    document.getElementById("result").innerText = `คุณได้คะแนน ${score}/5`;
+  }
+</script>
+
+  <header class="h-[500px] bg-cover bg-center flex items-center justify-center">
+    
+  </body>
+</html>

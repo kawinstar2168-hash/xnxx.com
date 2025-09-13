@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>การดูแลสุขภาพจิตในยุคดิจิทัล</title>
+    <style>
+      body {
+        background: url('img/1.png') no-repeat center center fixed;
+        background-size: cover;
+      }
+    </style>
+  </head>
+  <body class="text-gray-900 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white px-8 py-4 flex justify-between items-center shadow-md">
+      <h1 class="text-2xl font-bold">ภัยจากการใช้สื่อดิจิทัลมากเกินไป</h1>
+      <ul class="flex gap-6">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="timeline.html">บทนำ</a></li>
+        <li><a href="kingdoms.html">เนื้อหา</a></li>
+        <li><a href="quiz.html">การวิเคราะห์</a></li>
+        
+      </ul>
+    
+            <li class="relative">
+          <button id="menu-btn" 
+                  class="bg-yellow-500 text-black px-4 py-2 rounded-lg hover:bg-yellow-400">
+            เลือกหัวข้อ
+          </button>
+          <div id="menu-list" 
+               class="hidden absolute right-0 mt-2 w-48 bg-white text-black rounded-lg shadow-lg">
+            <a href="1.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่1</a>
+            <a href="2.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่2</a>
+            <a href="3.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่3</a>
+            <a href="4.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่4</a>
+            <a href="5.html" class="block px-4 py-2 hover:bg-amber-100">หัวข้อที่5</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <!-- Content -->
+    <div class="max-w-4xl mx-auto p-8 space-y-10">
+
+ 
+      <section class="bg-yellow-100 p-6 rounded-lg shadow-md">
+        <h2 class="text-2xl font-semibold mb-4">🔹ผลกระทบต่อสุขภาพกาย</h2>
+        <p>
+          ใช้หน้าจอนานเกินไปทำให้ปวดตา สายตาสั้นลง ปวดคอ บ่า ไหล่ และอาจทำให้เกิดปัญหาการนอนหลับ
+        </p>
+      </section>
+
+     
+   
+      <section class="bg-yellow-100 p-6 rounded-lg shadow-md">
+        <h2 class="text-2xl font-semibold mb-4">🔹ผลกระทบต่อสุขภาพจิต</h2>
+        <p>
+          การเสพสื่อมากเกินไปเสี่ยงต่อความเครียด ซึมเศร้า ความวิตกกังวล รวมถึงการเปรียบเทียบตัวเองกับคนอื่นในโซเชียล
+        </p>
+      </section>
+
+
+   
+      <!-- Section 1: ความสำคัญ -->
+      <section class="bg-yellow-100 p-6 rounded-lg shadow-md">
+        <h2 class="text-2xl font-semibold mb-4">🔹ปัญหาด้านพฤติกรรมและสังคม</h2>
+        <p>
+          อาจทำให้เสพติดโซเชียล ขาดสมาธิ หันหลังให้การเข้าสังคมจริง ขาดทักษะการสื่อสารแบบตัวต่อตัว
+        </p>
+      </section>
+
+      <!-- Section 1: ความสำคัญ -->
+      <section class="bg-yellow-100 p-6 rounded-lg shadow-md">
+        <h2 class="text-2xl font-semibold mb-4">🔹ความเสี่ยงด้านข้อมูลและความปลอดภัย</h2>
+        <p>
+         การใช้งานโดยไม่ระมัดระวังอาจทำให้ตกเป็นเหยื่อข่าวปลอม การโกงออนไลน์ หรือการถูกละเมิดข้อมูลส่วนตัว
+        </p>
+      </section>
+
+
+   
+      
+    </div>
+     <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu-list");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+
+      // คลิกข้างนอกเพื่อปิดเมนู
+      window.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+    </script>
+  </body>
+</html>
